@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="180" viewBox="0 0 240 180" fill="none">
+  <defs>
+    <linearGradient id="fur" x1="55" y1="25" x2="185" y2="155" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#AFC8DE"/>
+      <stop offset="1" stop-color="#647F9B"/>
+    </linearGradient>
+    <linearGradient id="mask" x1="75" y1="76" x2="168" y2="112" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#172638"/>
+      <stop offset="1" stop-color="#26364B"/>
+    </linearGradient>
+  </defs>
+  <g opacity=".9" stroke="#A78BFA" stroke-width="1.5">
+    <path d="M34 42h16M42 34v16M198 36h12M204 30v12M194 139h15M201.5 131.5v15"/>
+    <path d="m66 22 3 7 7 3-7 3-3 7-3-7-7-3 7-3 3-7Z" fill="#A78BFA" stroke="none"/>
+    <circle cx="187" cy="61" r="2" fill="#E8B65A" stroke="none"/>
+  </g>
+  <path d="M72 59 58 24c-2-5 4-9 9-6l39 26M168 59l14-35c2-5-4-9-9-6l-39 26" fill="url(#fur)" stroke="#D6E4F0" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M69 51 66 32l21 18M171 51l3-19-21 18" fill="#26364B"/>
+  <path d="M49 112c0-39 31-70 71-70s71 31 71 70c0 34-28 57-71 57s-71-23-71-57Z" fill="url(#fur)" stroke="#D6E4F0" stroke-width="3"/>
+  <path d="M52 91c17-15 35-20 53-12 10 4 20 4 30 0 18-8 36-3 53 12-8 23-25 36-47 32-10-2-19-2-29 0-22 4-39-9-47-32Z" fill="url(#mask)" stroke="#AFC8DE" stroke-width="2"/>
+  <path d="M82 98c7-8 17-10 27-5-2 11-9 17-19 17-5 0-8-4-8-12ZM158 98c-7-8-17-10-27-5 2 11 9 17 19 17 5 0 8-4 8-12Z" fill="#E8EDF4"/>
+  <ellipse cx="99" cy="99" rx="4" ry="5" fill="#101722"/>
+  <ellipse cx="141" cy="99" rx="4" ry="5" fill="#101722"/>
+  <path d="M114 117c3-4 9-4 12 0l-6 6-6-6Z" fill="#E8B65A"/>
+  <path d="M120 123v6m0 0c-5 5-10 5-14 1m14-1c5 5 10 5 14 1" stroke="#26364B" stroke-width="2" stroke-linecap="round"/>
+  <path d="M79 133c10 8 23 12 41 12s31-4 41-12" stroke="#D6E4F0" stroke-width="2" stroke-linecap="round" opacity=".8"/>
+  <path d="M42 151c21-10 39-9 54 2m102-2c-21-10-39-9-54 2" stroke="#8ECDF3" stroke-width="2" stroke-linecap="round" opacity=".7"/>
+</svg>
