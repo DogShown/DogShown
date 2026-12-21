@@ -7,6 +7,9 @@
     <img src="https://img.shields.io/badge/STYLE-COSMIC%20%7C%20CODE-080B12?style=for-the-badge&labelColor=080B12&color=A78BFA" alt="Cosmic code style" />
   </p>
 
+  <img src="https://raw.githubusercontent.com/DogShown/DogShown/main/assets/cosmic-raccoon.svg" width="112" alt="Minimal cosmic raccoon mascot" />
+
+  <sub>✦ CURIOUS BY NATURE · ALWAYS EXPLORING ✦</sub>
 
 </div>
 
